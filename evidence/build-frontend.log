@@ -62,7 +62,7 @@
 #8 ...
 
 #11 [build 4/7] RUN npm ci --no-audit --no-fund
-#11 5.988 
+#11 5.988
 #11 5.988 added 63 packages in 6s
 #11 5.989 npm notice
 #11 5.989 npm notice New major version of npm available! 10.9.9 -> 12.2.3
@@ -96,10 +96,10 @@
 #8 DONE 7.9s
 
 #14 [build 7/7] RUN npm run build
-#14 0.471 
+#14 0.471
 #14 0.471 > bookstore-frontend@1.0.0 build
 #14 0.471 > vite build
-#14 0.471 
+#14 0.471
 #14 0.760 vite v5.4.21 building for production...
 #14 0.834 transforming...
 #14 1.536 ✓ 30 modules transformed.

@@ -9,7 +9,7 @@ def api(path):
 
 targets = api('targets')['activeTargets']
 for t in targets:
-    print(t['scrapeUrl'], t['health'], t['lastError'])
+    print(t['scrapeUrl'], t['health'], t['lastError'] or 'healthy')
 assert {'backend', 'cadvisor'} <= {t['labels']['job'] for t in targets if t['health']=='up'}
 for expr in Path('prometheus/queries.txt').read_text().splitlines():
     rows = api('query?' + urlencode({'query': expr}))['result']
